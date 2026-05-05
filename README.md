@@ -1,3 +1,5 @@
+(code made private)
+
 # CS5700 Secure Reliable File Transfer
 
 This project implements a secure and reliable file transfer protocol on top of UDP using raw sockets. Both the client and server manually construct IPv4 and UDP headers, then add a custom Phase II security layer inside the UDP payload. The result is a Secure Reliable File Transfer (SRFT) system that provides:
